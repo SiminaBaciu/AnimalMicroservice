@@ -1,0 +1,15 @@
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\repository\BreedRepository.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\service\AnimalServiceImpl.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\config\RabbitMQConfig.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\repository\AnimalRepository.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\service\BreedService.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\messaging\AnimalEventPublisher.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\config\Main.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\service\BreedServiceImpl.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\model\Breed.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\controller\BreedController.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\service\AnimalService.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\model\Animal.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\controller\AnimalController.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\dto\BreedDTO.java
+C:\Users\Simina\Desktop\SOA_Assignment_Animal_Microservice\src\main\java\main\dto\AnimalDTO.java

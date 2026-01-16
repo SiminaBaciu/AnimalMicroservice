@@ -1,0 +1,15 @@
+main\messaging\AnimalEventPublisher.class
+main\model\Animal.class
+main\config\RabbitMQConfig.class
+main\config\Main.class
+main\repository\BreedRepository.class
+main\model\Breed.class
+main\service\BreedService.class
+main\service\BreedServiceImpl.class
+main\controller\AnimalController.class
+main\repository\AnimalRepository.class
+main\service\AnimalService.class
+main\service\AnimalServiceImpl.class
+main\dto\BreedDTO.class
+main\dto\AnimalDTO.class
+main\controller\BreedController.class
